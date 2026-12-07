@@ -1,0 +1,107 @@
+# Proyecto final — Lenguajes Interpretados
+
+## Información académica
+
+- Estudiante: Karen Ramos Quintero
+- Código de estudiante: 202037696
+- Grupo: 90
+- Programa: Ingeniería Electrónica
+- Universidad: Universidad Nacional Abierta y a Distancia (UNAD) — ECBTI
+- Curso: Lenguajes Interpretados (código 202037696)
+- Tutor: Geovany Alberto Catamuscay Medina
+- Actividad: Tarea 5 — Proyecto en GitHub y Artículo de Sustentación
+
+## Descripción del proyecto
+
+Sistema integrado de software en Python que consolida los módulos
+desarrollados durante el periodo: el control de un banco de baterías
+con sensor INA219, la consulta de registros del medidor trifásico
+Eastron SDM630 y el posicionamiento de servomotores de un brazo
+robótico. El código se gestiona con Git y GitHub, se normaliza bajo el
+estándar PEP 8 y se apoya en Google Colab para la medición del
+rendimiento de CPU.
+
+## Objetivos
+
+- Integrar los módulos de control y de datos en un solo sistema.
+- Aplicar el estándar PEP 8 en todo el código del repositorio.
+- Optimizar el rendimiento de los algoritmos y medir el tiempo de CPU.
+- Validar el funcionamiento mediante ejecuciones de prueba.
+- Gestionar el control de versiones con Git y GitHub.
+
+## Modalidad de desarrollo
+
+Desarrollo individual del proyecto final, asumiendo las funciones de
+Líder de Integración, Auditor PEP 8, Redactor Técnico y Revisor de
+Calidad, conforme al Lineamiento de Regla de Contingencia de Roles de
+la guía de aprendizaje.
+
+## Estructura del proyecto
+
+```
+202037696_Grupo90/
+├── README.md
+├── codigo/
+│   ├── main.py
+│   ├── control_baterias_ina219.py
+│   ├── diccionario_registros_sdm630.py
+│   └── posicionamiento_servomotores.py
+└── documento/
+    └── 202037696_Grupo90_Tarea5.pdf
+```
+
+## Módulos y origen de cada avance
+
+| Archivo | Tarea | Escenario industrial |
+|---|---|---|
+| `control_baterias_ina219.py` | Tarea 2 | Banco de baterías con sensor INA219 |
+| `diccionario_registros_sdm630.py` | Tarea 3 | Analizador de redes trifásicas SDM630 |
+| `posicionamiento_servomotores.py` | Tarea 4 | Control de servomotores (brazo robótico) |
+| `main.py` | Tarea 5 | Integración de los módulos en un sistema único |
+
+## Requisitos de ejecución
+
+- Python 3.10 o superior.
+- No requiere librerías externas: se usa el módulo estándar `time` y
+  tipos nativos de Python.
+
+Desde la carpeta `codigo/`:
+
+```bash
+python main.py
+```
+
+Ejecución individual de cada módulo:
+
+```bash
+python control_baterias_ina219.py
+python diccionario_registros_sdm630.py
+python posicionamiento_servomotores.py
+```
+
+## Cumplimiento del estándar PEP 8
+
+- Sangría de 4 espacios por nivel (sin tabuladores).
+- Nombres de variables y funciones en `snake_case`.
+- Líneas de código con máximo 79 caracteres.
+- Docstrings en cada función y comentarios en las secciones clave.
+- Constantes de umbral escritas en MAYÚSCULAS.
+- Bloque `if __name__ == "__main__":` en cada módulo.
+
+## Resultados de rendimiento (CPU)
+
+Medición en Google Colab sobre 16 000 ángulos
+(`[45.5, 90.2, 12.3, 179.9] * 4000`):
+
+| Indicador | Código original | Código optimizado |
+|---|---|---|
+| Tiempo de ejecución | 0.01305 s | 0.00123 s |
+| Reducción absoluta | — | 0.01182 s menos |
+| Reducción porcentual | — | 90.57 % |
+| Factor de velocidad | 1.00× | 10.61× |
+
+Cuadernos de evidencia en Google Colab:
+
+- Código original: https://colab.research.google.com/drive/17E7S5E_V_aYTMkM170qBRCYtR5gclEb1?usp=sharing
+- Código optimizado: https://colab.research.google.com/drive/1arz5L9Ms1Qy4Y7yOdyfrbchbZGcZ7Gfq?usp=sharing
+-
